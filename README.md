@@ -1,4 +1,4 @@
-<p align="center"><img width="736" height="759" alt="Image" src="https://files.catbox.moe/p91spf.webp" />
+<p align="center"><img width="736" height="759" alt="Image" src="https://files.catbox.moe/0raonw.png" />
 
 <p align="center"><small>art by sg_yskim on insta</small>
 
