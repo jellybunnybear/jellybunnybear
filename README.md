@@ -1,15 +1,7 @@
-<p align="center"><img width="736" height="759" alt="Image" src="https://files.catbox.moe/0raonw.png" />
-
-<p align="center"><small>art by sg_yskim on insta</small>
-
- <p align="center">─── ♡ ───
-  
+<p align="center"><img width="1198" height="557" alt="asmodeus cutie pieawww christmas aww" src="https://github.com/user-attachments/assets/86141fa6-4f3e-4543-93bb-7b4a9ee54932" />
+<p align="center"><small>hai hai haii !!
+ 
 　<p align="center"> [straw](https://jellybunnybear.straw.page) | [ata](https://jellybunnybear.atabook.org) | [guns](https://guns.lol/jellybunnybear)
-
-<br>
-<br>
-
- <p align="center">─── ♡ ───
  
 <p align="center">
   
